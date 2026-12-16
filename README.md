@@ -27,7 +27,7 @@
 ---
 
 ## 🛠️ Stack Technique
+`Siemens TIA Portal (S7-1200)` · `NetToPLCSIM` · `Raspberry Pi` · `Node-RED` · `MQTT` · `Siemens WinCC` · `Telegram Bot API` · `SolidWorks 3D`
 
-## 🛠️ Stack Technique
-**Siemens S7-1200 / TIA Portal** · **NetToPLCSIM** · **Raspberry Pi** · **Node-RED** · **Siemens WinCC** · **Telegram Bot API** · **SolidWorks 3D**
+
 ---
