@@ -28,11 +28,6 @@
 
 ## 🛠️ Stack Technique
 
-![Siemens S7-1200](https://img.shields.io/badge/Siemens-S7--1200%20%2F%20TIA%20Portal-009999?style=for-the-badge&logo=siemens&logoColor=white)
-![WinCC](https://img.shields.io/badge/SCADA-Siemens%20WinCC-006666?style=for-the-badge)
-![Node-RED](https://img.shields.io/badge/IIoT-Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Gateway-Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Telegram](https://img.shields.io/badge/Remote-Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/CAD%203D-SolidWorks-CC0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
-
+## 🛠️ Stack Technique
+**Siemens S7-1200 / TIA Portal** · **NetToPLCSIM** · **Raspberry Pi** · **Node-RED** · **Siemens WinCC** · **Telegram Bot API** · **SolidWorks 3D**
 ---
